@@ -1,5 +1,9 @@
 # Kvartalni alerti
 
+## 2026-12-04
+
+- **ULTA** (Ulta Beauty, Inc.) — 10-Q, podneto 2026-12-03, accession `0001104659-26-134326` — [SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001403568&type=10-Q&dateb=&owner=include&count=10)
+
 ## 2026-11-07
 
 - **JKHY** (Jack Henry & Associates, Inc.) — 10-Q, podneto 2026-11-06, accession `0000779152-26-000098` — [SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000779152&type=10-Q&dateb=&owner=include&count=10)
