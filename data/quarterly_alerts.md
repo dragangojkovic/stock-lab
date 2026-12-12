@@ -1,5 +1,9 @@
 # Kvartalni alerti
 
+## 2026-12-12
+
+- **CPRT** (Copart, Inc.) — 10-Q, podneto 2026-12-09, accession `0001193125-26-492197` — [SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000900075&type=10-Q&dateb=&owner=include&count=10)
+
 ## 2026-12-04
 
 - **ULTA** (Ulta Beauty, Inc.) — 10-Q, podneto 2026-12-03, accession `0001104659-26-134326` — [SEC EDGAR](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001403568&type=10-Q&dateb=&owner=include&count=10)
